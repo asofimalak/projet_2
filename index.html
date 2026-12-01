@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Accessible Interactive Photo Gallery</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body onload="setTabIndex()">
+
+  <h1>Accessible Photo Gallery</h1>
+  <h2>Hover or tab through the thumbnails below</h2>
+
+  <div id="image">
+    Hover over an image below to display here
+  </div>
+
+  <div class="gallery">
+    <img class="preview" src="https://picsum.photos/id/1015/600/400" alt="Mountain river valley with green forest" onmouseover="upDate(this)" onmouseleave="unDo()" onfocus="upDate(this)" onblur="unDo()">
+
+    <img class="preview" src="https://picsum.photos/id/1018/600/400" alt="Scenic mountain peaks under a clear sky" onmouseover="upDate(this)" onmouseleave="unDo()" onfocus="upDate(this)" onblur="unDo()">
+
+    <img class="preview" src="https://picsum.photos/id/1025/600/400" alt="Pug dog wrapped in a cozy blanket" onmouseover="upDate(this)" onmouseleave="unDo()" onfocus="upDate(this)" onblur="unDo()">
+
+    <img class="preview" src="https://picsum.photos/id/1035/600/400" alt="Calm waterfall flowing over dark rocks" onmouseover="upDate(this)" onmouseleave="unDo()" onfocus="upDate(this)" onblur="unDo()">
+
+    <img class="preview" src="https://picsum.photos/id/1043/600/400" alt="Rocky coastline beside ocean waves" onmouseover="upDate(this)" onmouseleave="unDo()" onfocus="upDate(this)" onblur="unDo()">
+
+    <img class="preview" src="https://picsum.photos/id/1050/600/400" alt="Dramatic ocean cliffs at low tide" onmouseover="upDate(this)" onmouseleave="unDo()" onfocus="upDate(this)" onblur="unDo()">
+  </div>
+
+</body>
+</html>
